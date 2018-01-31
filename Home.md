@@ -1,1 +1,1 @@
-Manticore Search
+Manticore Search Company page 
