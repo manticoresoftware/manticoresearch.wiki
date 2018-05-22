@@ -1,7 +1,7 @@
 write-only FTP for customer data:
 
 ```
-ftp: 88.99.251.227
+ftp: dev.manticoresearch.com
 user: manticorebugs
 pass: shithappens
 ```
