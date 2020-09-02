@@ -12,6 +12,12 @@ compatible, but they will miss any new functionalities introduced in Manticore S
 
 * Go  -  https://github.com/manticoresoftware/go-sdk
 
+* Python - https://github.com/manticoresoftware/manticoresearch-python
+
+* Javascript -  https://github.com/manticoresoftware/manticoresearch-javascript
+
+* Java - https://github.com/manticoresoftware/manticoresearch-java
+
 ## 3rd Party clients
 
 * Ruby - https://github.com/pat/thinking-sphinx
@@ -21,6 +27,7 @@ compatible, but they will miss any new functionalities introduced in Manticore S
 * PHP - https://github.com/FoolCode/SphinxQL-Query-Builder
 
 * Symfony bundle - https://github.com/pluk77/SymfonySphinxBundle
+
 * Elixir - https://github.com/Tyler-pierce/giza_sphinxsearch
 
 ## Libraries
@@ -32,5 +39,6 @@ compatible, but they will miss any new functionalities introduced in Manticore S
 ## Monitoring
 
 * collectd - https://github.com/CoolCold/collectd-manticore
+
 * netdata - https://github.com/bbaronSVK/netdata-manticore-module
 
