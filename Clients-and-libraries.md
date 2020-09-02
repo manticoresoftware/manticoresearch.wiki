@@ -21,6 +21,7 @@ compatible, but they will miss any new functionalities introduced in Manticore S
 * PHP - https://github.com/FoolCode/SphinxQL-Query-Builder
 
 * Symfony bundle - https://github.com/pluk77/SymfonySphinxBundle
+* Elixir - https://github.com/Tyler-pierce/giza_sphinxsearch
 
 ## Libraries
 
