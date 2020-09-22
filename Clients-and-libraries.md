@@ -18,6 +18,8 @@ compatible, but they will miss any new functionalities introduced in Manticore S
 
 * Java - https://github.com/manticoresoftware/manticoresearch-java
 
+* Elixir - https://github.com/manticoresoftware/manticoresearch-elixir
+
 ## 3rd Party clients
 
 * Ruby - https://github.com/pat/thinking-sphinx
